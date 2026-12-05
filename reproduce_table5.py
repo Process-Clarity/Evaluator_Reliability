@@ -1,4 +1,4 @@
-"""Reproduce Table 5 (worked example) of "From Evaluator Reliability to
+"""Reproduce Table (worked example) of "From Evaluator Reliability to
 Evaluator Detectability" (M. Sutton, 2026).
 
 Setting: 1,000 adjudicated items; the primary evaluator R fails on 200.
